@@ -50,10 +50,8 @@ parts:
     plugin: dump
     source:
       - on amd64: https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.gz
-      - on armhf: https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-armv7l.tar.gz
       - on arm64: https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-arm64.tar.gz
-      # - on s390x: https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-s390x.tar.gz
-      # - on ppc64el: https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-ppc64le.tar.gz
+      - on armhf: https://nodejs.org/dist/v22.23.4/node-v22.23.4-linux-armv7l.tar.gz
   node-red:
     after: [node]
     plugin: nil # We use the nil plugin so we can fully override the build with whatever we need to do
